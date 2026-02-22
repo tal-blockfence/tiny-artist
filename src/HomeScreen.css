@@ -1,0 +1,202 @@
+.home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 16px;
+  min-height: 100vh;
+  background: #fef9f0;
+}
+
+.home-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 760px;
+  margin-bottom: 4px;
+}
+
+.home-title {
+  font-size: 3rem;
+  font-family: 'Comic Sans MS', 'Chalkboard SE', cursive;
+  color: #e74c3c;
+  margin-bottom: 4px;
+}
+
+.home-subtitle {
+  font-size: 1.3rem;
+  font-family: 'Comic Sans MS', 'Chalkboard SE', cursive;
+  color: #888;
+  margin-bottom: 24px;
+}
+
+.category-tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.tab-btn {
+  font-size: 1.1rem;
+  font-family: 'Comic Sans MS', 'Chalkboard SE', cursive;
+  padding: 10px 24px;
+  border-radius: 50px;
+  border: 3px solid transparent;
+  background: #fff;
+  cursor: pointer;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  transition: all 0.15s;
+  color: #555;
+}
+
+.tab-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+}
+
+.tab-btn.active {
+  background: #e74c3c;
+  color: #fff;
+  border-color: #c0392b;
+}
+
+.drawing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 760px;
+}
+
+.drawing-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  background: #fff;
+  border: 3px solid transparent;
+  border-radius: 20px;
+  padding: 16px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: all 0.15s;
+}
+
+.drawing-card:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.14);
+  border-color: #e74c3c;
+}
+
+.drawing-preview {
+  width: 120px;
+  height: 120px;
+}
+
+.drawing-preview svg {
+  width: 100%;
+  height: 100%;
+}
+
+.drawing-name {
+  font-size: 1.1rem;
+  font-family: 'Comic Sans MS', 'Chalkboard SE', cursive;
+  color: #444;
+  font-weight: bold;
+}
+
+/* ── My Paintings tab ── */
+.my-paintings-tab {
+  position: relative;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #e74c3c;
+  color: white;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  font-size: 0.75rem;
+  margin-left: 6px;
+}
+
+/* ── Saved painting cards ── */
+.painting-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  background: #fff;
+  border: 3px solid #ddd;
+  border-radius: 20px;
+  padding: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: all 0.15s;
+}
+
+.painting-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.14);
+  border-color: #2ecc71;
+}
+
+.painting-thumb {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid #eee;
+}
+
+.painting-date {
+  font-size: 0.8rem;
+  color: #aaa;
+  font-family: system-ui, sans-serif;
+}
+
+.painting-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.resume-btn {
+  background: #2ecc71;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 6px 14px;
+  font-family: 'Comic Sans MS', 'Chalkboard SE', cursive;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.resume-btn:hover { background: #27ae60; }
+
+.delete-btn {
+  background: none;
+  border: 2px solid #eee;
+  border-radius: 10px;
+  padding: 6px 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+
+.delete-btn:hover { border-color: #e74c3c; }
+
+/* ── Empty state ── */
+.empty-state {
+  text-align: center;
+  margin-top: 60px;
+  color: #aaa;
+  font-family: 'Comic Sans MS', 'Chalkboard SE', cursive;
+  font-size: 1.2rem;
+  line-height: 2;
+}
